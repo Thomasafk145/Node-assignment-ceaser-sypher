@@ -1,0 +1,22 @@
+GET http://localhost:3000/messages
+ 
+GET http://localhost:3000/messages?title=welcome
+ 
+GET http://localhost:3000/messages?title=welcome&shift=3
+ 
+POST http://localhost:3000/messages
+
+Content-Type: application/json
+{
+  "title": "note",
+  "message": "this is easy",
+  "shift": 3
+}
+ 
+POST http://localhost:3000/messages
+
+Content-Type: application/json
+ 
+{
+  "title": "oops"
+}
